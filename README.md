@@ -94,6 +94,8 @@ Godot_v4.7.2-stable_win64.exe --path game
 
 Windows 下也可以直接双击 `启动游戏.bat`（前提是 Godot 免安装版放在仓库根目录的 `engine/` 文件夹）。
 
+> 首次启动时 Godot 会自动导入全部资源（约 1–2 分钟，期间有进度条）。导入产物在 `game/.godot/`，已被 `.gitignore` 排除，不需要入库。
+
 ### 素材拉取说明
 
 `tools/fetch_assets.py` 会下载：
