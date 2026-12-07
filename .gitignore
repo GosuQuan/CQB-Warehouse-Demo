@@ -1,0 +1,36 @@
+# ---- Godot 引擎（255MB，免安装版不入库，自行下载 Godot 4.7.2）----
+/engine/
+*.exe
+*.exe.zip
+
+# ---- Godot 导入缓存与导出产物（.godot/ 是导入缓存，含生成资源，不入库）----
+/game/.godot/
+/game/build/
+/game/export/
+*.translation
+
+# ---- 第三方大素材（约 330MB，用 tools/fetch_assets.py 复现）----
+#      Poly Haven 道具/贴图/HDRI 为 CC0，Soldier.glb 受 Mixamo 条款约束，
+#      两者都不随仓库分发，由 fetch_assets.py 一条命令拉回。
+/game/assets/models/
+/game/assets/textures/
+/game/assets/hdri/
+
+# ---- 运行时日志与临时文件 ----
+*.log
+*.err
+/game/diag.log
+
+# ---- 截图产物（不入库；正文引用的图放在 docs/images/）----
+/shots/
+/*.png
+
+# ---- Python 缓存 ----
+__pycache__/
+*.pyc
+
+# ---- 系统与编辑器 ----
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
