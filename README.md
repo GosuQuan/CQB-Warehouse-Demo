@@ -210,7 +210,7 @@ godot --path game -- --fpsprobe
 
 ## 许可与致谢
 
-**代码**：MIT（见 [LICENSE](LICENSE)）。
+**代码**：MIT（见 [LICENSE](LICENSE)）。**第三方素材**：各自独立许可，汇总见 [game/assets/CREDITS.md](game/assets/CREDITS.md) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 **素材**：仓库内音频与特效贴图随代码分发，各自带独立许可，清单见 [game/assets/CREDITS.md](game/assets/CREDITS.md)。需要特别署名的是：
 
