@@ -2,6 +2,8 @@
 
 **Godot 4.7 + 第一人称室内仓库 CQB 枪战 Demo** —— 场景全部由代码生成，素材许可干净，每个机制都有无头自动化断言。
 
+[仓库](https://github.com/GosuQuan/CQB-Warehouse-Demo) · [技术方案](docs/技术方案.md) · [架构设计](docs/架构设计.md) · [素材许可](game/assets/CREDITS.md) · MIT
+
 ![腰射视角](docs/images/hipfire.png)
 
 > 一间 48m × 30m 的旧仓库。货架阵列、集装箱、值班室。七个武装守卫在巡逻。你有一把装了消音器的步枪，和一个会自己回正的后坐力模型。
@@ -79,7 +81,7 @@
 
 ```bash
 # 1) 克隆
-git clone https://github.com/<你的账号>/CQB-Warehouse-Demo.git
+git clone https://github.com/GosuQuan/CQB-Warehouse-Demo.git
 cd CQB-Warehouse-Demo
 
 # 2) 拉取第三方素材（约 330MB，Poly Haven CC0 + three.js Soldier）
